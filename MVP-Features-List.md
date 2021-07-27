@@ -5,7 +5,7 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating habits & achieving them)
 
-# 3. Form for establishing habits
+# 3. Establishing habits
 * Logged in users can create habits
 * Logged in users can view habits
 * Logged in users can edit and delete existing habits
