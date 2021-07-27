@@ -1,5 +1,3 @@
-### Welcome to the Achievement wiki
-
 ## What is Achievement?
 
 Achievement is a simple, beautiful, intuitive habit tracker. It brings GitHub's green garden to any aspect of your life.
