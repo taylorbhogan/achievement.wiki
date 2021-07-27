@@ -14,4 +14,4 @@ These are the user stories that will direct implementation of the MVP.
 
 ## Database Schema
 
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/60ff050d28da596eb54e1a28'> </iframe>
+[dbdiagram.io](https://dbdiagram.io/d/60ff050d28da596eb54e1a28)
