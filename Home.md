@@ -1,4 +1,4 @@
-Welcome to the Achievement wiki.
+### Welcome to the Achievement wiki
 
 ## What is Achievement?
 
