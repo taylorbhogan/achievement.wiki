@@ -12,6 +12,4 @@ This is the list of features for the minimum viable product.
 
 These are the user stories that will direct implementation of the MVP.
 
-## Database Schema
-
-[dbdiagram.io](https://dbdiagram.io/d/60ff050d28da596eb54e1a28)
+## [Database Schema](https://dbdiagram.io/d/60ff050d28da596eb54e1a28)
