@@ -14,4 +14,12 @@
 * `POST /api/habits` -add a habit
 * `GET /api/habits/:id` -returns a specific habit
 * `PATCH /api/habits/:id` -update a specific habit
+* `DELETE /api/habits/:id` -delete a specific habit
 * `GET /api/habits/users/:id` -returns a list of habits for a specific user 
+
+### `achievements`
+* `POST /api/achievements` -add an achievement
+* `GET /api/achievements/:id` -returns a specific achievement
+* `PATCH /api/achievements/:id` -update a specific achievement
+* `DELETE /api/achievements/:id` -delete a specific achievement
+* `GET /api/achievements/users/:id` -returns a list of achievements for a specific user 
