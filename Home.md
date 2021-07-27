@@ -6,4 +6,8 @@ Achievement is a simple, beautiful, intuitive habit tracker.
 
 ## [[MVP Features List]]
 
-This is the list of features for the minimum viable product, MVP.
+This is the list of features for the minimum viable product.
+
+## [[User Stories]]
+
+These are the user stories that will direct implementation of the MVP.
