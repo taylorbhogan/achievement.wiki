@@ -1,4 +1,5 @@
 # 1. Hosting on Heroku
+* Achievement lives on a live link that never sleeps
 
 # 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
